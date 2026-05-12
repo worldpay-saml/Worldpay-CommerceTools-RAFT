@@ -51,7 +51,7 @@
     "@reflet/http": "^1.0.0",
     "body-parser": "^1.20.3",
     "dotenv": "^16.4.7",
-    "express": "^4.21.2",
+    "express": "^4.22.2",
     "express-basic-auth": "^1.2.1",
     "yup": "^1.6.1"
   },
