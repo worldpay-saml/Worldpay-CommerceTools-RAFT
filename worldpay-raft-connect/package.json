@@ -44,7 +44,7 @@
     "typescript": "^5.7.3"
   },
   "dependencies": {
-    "@commercetools-backend/loggers": "^22.39.1",
+    "@commercetools-backend/loggers": "^27.5.3",
     "@commercetools/platform-sdk": "^8.1.0",
     "@commercetools/sdk-client-v2": "^3.0.0",
     "@gradientedge/worldpay-raft-connector": "file:../packages/worldpay-raft-connector",
